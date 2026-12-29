@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "84.2.0.20261204"
+  version: "84.2.0.20261229"
 
 package:
   name: types-setuptools
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/t/types-setuptools/types_setuptools-${{ version }}.tar.gz
-    sha256: 3965c19fe0184d73df7f3b1852e284491233b9b091ee036f0c26b80544c51762
+    sha256: c9845a6596eeb64b18e87e5c5d6dd18c3c826fa93784ed39f34822a8956d0356
   - url: https://raw.githubusercontent.com/python/typeshed/main/LICENSE
     sha256: 295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe
 
